@@ -14,7 +14,7 @@ class TEPReactorPipeline:
         self.df_train: pd.DataFrame | None = None
         self.df_test: pd.DataFrame | None = None
         
-        # Guardamos los números del set de entrenamiento para aplicarlos al testeo
+        # Guarda los números del set de entrenamiento para aplicarlos al testeo
         self.x_min: float | None = None
         self.x_max: float | None = None
         
@@ -60,7 +60,7 @@ class TEPReactorPipeline:
             
             chunks = []
             for chunk in tqdm(iter_csv, desc=desc):
-                # Analizamos explícitamente a la Falla 8 (ruido Gausseano)
+                # Analiza la Falla 8 (ruido Gausseano)
                 mask = (chunk['faultNumber'] == 8) & (chunk['simulationRun'] <= 50)
                 filtered_chunk = chunk[mask]
                 
