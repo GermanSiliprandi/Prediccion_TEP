@@ -3,6 +3,3 @@ TEP_FaultFree_Testing.csv
 TEP_FaultFree_Training.csv
 TEP_Faulty_Testing.csv
 TEP_Faulty_Training.csv
-Digital_Sensor_Falla1AC.py
-Digital_Sensor_Falla14_Ref_Valv.py
-Digital_Sensor_obsolete.py
