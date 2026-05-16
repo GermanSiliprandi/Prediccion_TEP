@@ -1,0 +1,5 @@
+venv/
+TEP_FaultFree_Testing.csv
+TEP_FaultFree_Training.csv
+TEP_Faulty_Testing.csv
+TEP_Faulty_Training.csv
